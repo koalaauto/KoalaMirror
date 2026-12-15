@@ -43,7 +43,7 @@ Coming to Google Play. The first 15 days are free, including the car. [Learn mor
 
 - **Root required**: Magisk, KernelSU or APatch.
 - Android 12L to 17 with Google Play services, Android Auto 16.7 to 18.2.
-- Free Basic mode. Full features are a paid plan with a 30-day trial.
+- Free Basic mode. Full features are a paid plan with a 15-day trial.
 
 [Download and setup](https://koalamirror.com/auto)
 
